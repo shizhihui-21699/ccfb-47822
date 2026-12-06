@@ -1,0 +1,55 @@
+# 候选词句库 —— 模拟“模型按主题生成的大量候选”
+# 主题:深夜雨巷,思念远方的人(《雨夜港湾》)
+# ---------------------------------------------------------------
+# 格式: 词句|粤拼(逐字,空格分隔,末位为声调 1-9)|主题相关度 0-1|意象标签(逗号分隔)
+# 实际使用时,此文件由生成模型按主题批量产出,程序只负责搜索最佳组合。
+# ---------------------------------------------------------------
+
+# ---- 七字句(主歌/副歌通用)----
+深夜的灯火渐暗|sam1 je6 dik1 dang1 fo2 zim6 am3|0.90|夜,灯火
+冷雨洒落长街里|laang5 jyu5 saa2 lok6 coeng4 gaai1 leoi5|0.85|雨,街
+心中思念像潮水|sam1 zung1 si1 nim6 zoeng6 ciu4 seoi2|0.90|思念,潮
+回忆当天那笑容|wui4 jik1 dong1 tin1 naa5 siu3 jung4|0.80|回忆
+梦里相逢又别离|mung6 leoi5 soeng1 fung4 jau6 bit6 lei4|0.85|梦,别离
+维港夜色沉如水|wai4 gong2 je6 sik1 cam4 jyu4 seoi2|0.90|港,夜
+孤舟远去海连天|gu1 zau1 jyun5 heoi3 hoi2 lin4 tin1|0.80|海
+潮起潮退人未归|ciu4 hei2 ciu4 teoi3 jan4 mei6 gwai1|0.85|潮
+灯塔闪烁照归途|dang1 taap3 sim2 soek3 ziu3 gwai1 tou4|0.85|灯火
+夜半钟声渡海来|je6 bun3 zung1 sing1 dou6 hoi2 loi4|0.80|夜,海
+千言万语化潮声|cin1 jin4 maan6 jyu5 faa3 ciu4 sing1|0.85|潮
+岁月无声催人老|seoi3 jyut6 mou4 sing1 ceoi1 jan4 lou5|0.75|岁月
+窗前雨声滴到明|coeng1 cin4 jyu5 sing1 dik6 dou3 ming4|0.80|雨
+思念如潮涌心间|si1 nim6 jyu4 ciu4 jung2 sam1 gaan1|0.90|思念,潮
+风雨中同唱此歌|fung1 jyu5 zung1 tung4 coeng3 ci2 go1|0.75|风雨
+星光照我独行路|sing1 gwong1 ziu3 ngo5 duk6 hang4 lou6|0.80|星
+海风吹散旧时梦|hoi2 fung1 ceoi1 saan3 gau6 si4 mung6|0.80|海,梦
+天涯海角两茫茫|tin1 ngaai4 hoi2 gok3 loeng5 mong4 mong4|0.75|海
+渔火点点映孤城|jyu4 fo2 dim2 dim2 jing2 gu1 sing4|0.80|灯火,海
+归帆一叶破烟波|gwai1 faan4 jat1 jip6 po3 jin1 bo1|0.80|海,船
+
+# ---- 七字句(副歌,情绪上扬)----
+心中有你就有光|sam1 zung1 jau5 nei5 zau6 jau5 gwong1|0.90|光
+风雨过后见彩虹|fung1 jyu5 gwo3 hau6 gin3 coi2 hung4|0.85|雨,虹
+黑夜尽头是黎明|hak1 je6 zeon6 tau4 si6 lai4 ming4|0.90|夜,黎明
+陪你走到天光时|pui4 nei5 zau2 dou3 tin1 gwong1 si4|0.85|陪伴
+盼望归期终有日|paan3 mong6 gwai1 kei4 zung1 jau5 jat6|0.80|盼望
+海誓山盟此情在|hoi2 sai6 saan1 mang4 ci2 cing4 zoi6|0.80|誓言
+唱尽心中那段情|coeng3 zeon6 sam1 zung1 naa5 dyun6 cing4|0.80|情
+明日天光再相逢|ming4 jat6 tin1 gwong1 zoi3 soeng1 fung4|0.85|重逢
+
+# ---- 六字句(副歌末句)----
+此情永不改变|ci2 cing4 wing5 bat1 goi2 bin3|0.85|情
+爱你直到天光|oi3 nei5 zik6 dou3 tin1 gwong1|0.90|爱,光
+思念直到永远|si1 nim6 zik6 dou3 wing5 jyun5|0.85|思念
+明天总会更好|ming4 tin1 zung2 wui5 gang3 hou2|0.85|希望
+黎明就在眼前|lai4 ming4 zau6 zoi6 ngaan5 cin4|0.85|黎明
+你是我心中光|nei5 si6 ngo5 sam1 zung1 gwong1|0.85|光
+雨后总有晴天|jyu5 hau6 zung2 jau5 cing4 tin1|0.80|雨,晴
+情深一生不变|cing4 sam1 jat1 sang1 bat1 bin3|0.80|情
+为你守到天明|wai4 nei5 sau2 dou3 tin1 ming4|0.85|守候
+彼此心意相通|bei2 ci2 sam1 ji3 soeng1 tung1|0.80|心
+风雨后见彩虹|fung1 jyu5 hau6 gin3 coi2 hung4|0.85|虹
+长夜尽头有星|coeng4 je6 zeon6 tau4 jau5 sing1|0.85|夜,星
+心灯照路未停|sam1 dang1 ziu3 lou6 mei6 ting4|0.80|灯火
+梦尽处见繁星|mung6 zeon6 cyu3 gin3 faan4 sing1|0.80|梦,星
+伴你走出困境|bun6 nei5 zau2 ceot1 kwan3 ging2|0.80|陪伴
